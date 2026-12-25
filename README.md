@@ -5,4 +5,4 @@
 ![My Skills](https://skillicons.dev/icons?i=c,cpp,python)
 
 ## Относительно знаю:
-![My Skills](https://skillicons.dev/icons?i=lua)
+![My Skills](https://skillicons.dev/icons?i=lua,java)
